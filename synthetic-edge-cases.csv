@@ -1,0 +1,7 @@
+sample_id,timestamp,sensor,value,threshold,status,test_category
+SAMPLE-9001,2026-01-03T08:00:00Z,voltage,250,60,open,out_of_range
+SAMPLE-9002,2026-01-03T09:00:00Z,current,-5,50,pending,out_of_range
+SAMPLE-9003,2026-01-03T10:00:00Z,temperature,500,55,open,out_of_range
+SAMPLE-9004,2026-01-03T11:00:00Z,voltage,,60,open,schema_error
+SAMPLE-9005,2026-01-03T12:00:00Z,pressure,45,50,closed,schema_error
+BAD-ID,2026/01/03 13:00:00,temperature,abc,50,unknown,schema_error
